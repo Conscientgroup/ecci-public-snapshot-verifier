@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you cite the E-CCI public snapshot schema or verifier CLI in research or reporting, please cite it using these details."
+title: "ecci-public-snapshot-verifier: Cryptographic Verifier for the E-CCI Public-Record Index Snapshot"
+version: "1.0.0"
+date-released: "2026-12-30"
+license: "Apache-2.0"
+url: "https://energycapitalindex.com/"
+repository-code: "https://github.com/energycapitalindex/ecci-public-snapshot-verifier"
+authors:
+  - name: "The Conscient Group LLC"
+    website: "https://theconscientgroup.com/"
+keywords:
+  - "energy-grid"
+  - "interconnection"
+  - "ferc"
+  - "ercot"
+  - "pjm"
+  - "sec-edgar"
+  - "public-records"
+  - "sha256"
+  - "provenance"
+abstract: "Zero-dependency CLI verifier validating canonical SHA-256 digests, schema invariants, and statutory provenance notices on the E-CCI — Energy Capital Convergence Index public snapshot (18 public-record series, 1,575,811 indexed records)."
