@@ -30,14 +30,18 @@ python verify_snapshot.py --file ./snapshot.json
 
 Exit code `0` indicates cryptographic and schema verification passed; non-zero indicates tampering, corruption, or schema mismatch.
 
-## Ecosystem Anchors
+## Official E-CCI Channels & Parent Flywheel
 
-- Canonical Index: `https://energycapitalindex.com/`
-- Research Monographs: `https://energycapitalindex.com/briefs`
-- Methodology & Glossary: `https://energycapitalindex.com/methodology`
-- Dataset Catalog: `https://energycapitalindex.com/datasets`
-- Press Kit: `https://energycapitalindex.com/press`
-- Parent Organization: `https://theconscientgroup.com/` (`https://github.com/Conscientgroup`)
+- **Canonical Index:** `https://energycapitalindex.com/`
+- **Research Monographs (12):** `https://energycapitalindex.com/briefs`
+- **Methodology & Glossary:** `https://energycapitalindex.com/methodology`
+- **Dataset Catalog (6 Domain Datasets):** `https://energycapitalindex.com/datasets`
+- **Press & Media Kit:** `https://energycapitalindex.com/press`
+- **Machine-Readable Discovery:** [Knowledge Graph (`graph.json`)](https://energycapitalindex.com/graph.json) · [`llms.txt`](https://energycapitalindex.com/llms.txt) · [Atom Feed (`feed.xml`)](https://energycapitalindex.com/feed.xml) · [Agent Card](https://energycapitalindex.com/.well-known/agent-card.json)
+- **LinkedIn:** [E-CCI — Energy Capital Convergence Index](https://www.linkedin.com/company/energycapitalindex) (Org ID `144321807`)
+- **Substack Dispatch:** [`energycapitalindex.substack.com`](https://energycapitalindex.substack.com) ([RSS Feed](https://energycapitalindex.substack.com/feed) · Author: *E-CCI Editorial Desk*)
+- **Bluesky:** [`@energycapitalindex.com`](https://bsky.app/profile/energycapitalindex.com) (DNS-verified DID: `did:plc:fetcjrungsc4wxhms5telz5o`)
+- **Parent Organization:** [The Conscient Group LLC](https://theconscientgroup.com/) ([Portfolio Entity Lattice `graph.json`](https://theconscientgroup.com/graph.json) · [GitHub](https://github.com/Conscientgroup))
 
 ## Legal Boundary, Non-Affiliation & Licensing
 
