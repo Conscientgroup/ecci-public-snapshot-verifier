@@ -1,0 +1,31 @@
+name: Verify Public Snapshot CLI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Syntax check CLI and JSON Schema
+        run: |
+          python -m py_compile verify_snapshot.py
+          python -m json.tool schema/ecci-snapshot-v1.schema.json > /dev/null
+
+      - name: Verify live E-CCI public snapshot SHA-256
+        run: python verify_snapshot.py --json
